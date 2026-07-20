@@ -1,0 +1,47 @@
+# Privacy Policy for Nooom
+Last Updated: Jul 20, 2026
+Nooom is developed and operated by Impossible Plan ("we," "us," or "our"). We are committed to protecting your privacy. This Privacy Policy explains how information is handled when you use the App.
+## 1. Information Collection and Use
+Nooom is designed with a privacy-focused approach.
+### On-Device Processing
+* Some core features of the App operate on your device.
+* Certain AI-powered image analysis features require sending images to third-party AI services for processing.
+* No account or sign-in is required.
+### Subscription and Purchase Information
+* **No Financial Data Storage**: All subscriptions and in-app purchases are handled entirely by Apple via the App Store. We do not collect, process, or store financial data such as credit card numbers or billing addresses.
+* **On-Device Status Validation**: Subscription status and active entitlements are verified locally on your device using Apple's official APIs. We do not transmit or store your subscription purchase history on any external servers.
+### Images and Content
+When you use image analysis features:
+* **Active User Choice**: Images you capture or upload are sent to Google Gemini API provided by Google LLC only when you actively choose to use the image analysis features (such as scanning an object for language learning).
+* **Strictly for Learning**: Images are processed strictly for the purpose of language learning analysis.
+* **No Server Storage**: We do not store your images on our own servers after processing is completed.
+* **No Model Training or Advertising**: Images uploaded are never used for advertising, marketing, or to train artificial intelligence (AI) models.
+## 2. Advertising and Tracking
+### Third-Party Advertising
+The App uses advertising services to display ads. 
+* **User Consent (ATT)**: Personalized advertising requires your explicit consent through the iOS App Tracking Transparency (ATT) prompt.
+* **Preference Settings**: You can change your tracking preferences or revoke tracking permissions at any time in your iOS device settings.
+* These advertising services may collect information including device identifiers (such as IDFA), approximate location, and app interaction data to deliver and personalize advertisements or measure ad performance.
+## 3. Third-Party Services
+The App relies on the following third-party services:
+* **Google Gemini API** (provided by Google LLC) — for image recognition and language processing.
+* **Google AdMob** (provided by Google LLC) — for advertising.
+* **Apple App Store** (provided by Apple Inc.) — for processing subscription transactions and validating purchase status.
+These services operate under their own privacy policies. We do not control how they collect or use data.
+## 4. Data Storage and Security
+* We do not store personal data on our own servers.
+* Data processed by third-party services is subject to their security practices.
+* We implement reasonable measures to protect information. However, no method of transmission over the internet is completely secure.
+## 5. Children’s Privacy
+Nooom is designed for general audiences and is not specifically directed to children. We do not knowingly collect personal information from children. If you are under the minimum age required by applicable laws in your region, please do not use the App without appropriate parental or guardian consent.
+## 6. Your Rights and Choices
+You can:
+* Control tracking permissions through iOS settings.
+* Manage advertising preferences via your device settings.
+* Manage or cancel subscriptions directly in your Apple ID account settings.
+* Revoke permissions (such as camera access) at any time.
+## 7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Updates will be posted within the App or on our website. The updated date will be revised accordingly. Continued use of the App constitutes acceptance of the updated policy.
+## 8. Contact Us
+If you have any questions, suggestions, or concerns, please contact us:
+📧 hello@impossible.club
